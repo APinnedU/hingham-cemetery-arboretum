@@ -87,7 +87,7 @@ i{{color:var(--muted)}}small{{color:var(--muted)}}
 </style></head><body><main>
 <p class="eyebrow">Hingham Cemetery Arboretum · as of {AS_OF}</p>
 <h1>Tree inventory and status</h1>
-<p class="lede">We have enough named trees for ArbNet Level I (25 taxa). What's left is getting each one on the map and finishing the paperwork. <a href="./">Open the interactive map</a>.</p>
+<p class="lede">We have enough named and mapped trees for ArbNet Level I (25 taxa). What's left is mostly paperwork, plus placing the newest finds. <a href="./">Open the interactive map</a>.</p>
 <div class="stats">
 <div class="stat"><b>{len(trees)}</b><span>records on the list</span></div>
 <div class="stat"><b>{inv_taxa}</b><span>taxa in the original inventory (25 needed)</span></div>
@@ -103,7 +103,7 @@ i{{color:var(--muted)}}small{{color:var(--muted)}}
 </ul></div>
 <h2>What's left before we apply</h2>
 <div class="card"><ol>
-<li><b>Map 25 or more taxa with scientific names.</b> {placed_taxa} are mapped from photo GPS now. The original photos and videos behind the Hills of Hingham reels will add the rest.</li>
+<li><b>Map 25 or more taxa with scientific names.</b> {'Done: ' + str(placed_taxa) + ' taxa are mapped from photo GPS. The original photos and videos behind the Hills of Hingham reels will place the seven new trees as well.' if placed_taxa >= 25 else str(placed_taxa) + ' are mapped from photo GPS now. The original photos and videos behind the Hills of Hingham reels will add the rest.'}</li>
 <li><b>Three checks on the next walk:</b> is 06 a Norway or a Brewer spruce, is 21 a balsam or a Nordmann fir, and which pine is the Austrian pine (42 or 22)? The needles answer all three.</li>
 <li><b>Arboretum plan,</b> 2 to 4 pages, adopted by the board.</li>
 <li><b>Name the arboretum manager</b> and the arborist we use.</li>
