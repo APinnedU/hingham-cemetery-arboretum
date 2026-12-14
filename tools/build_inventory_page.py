@@ -29,7 +29,7 @@ def row(t):
     board = any(f.startswith('Board list Dec 9 2026') and 'Matches this record' in f for f in t.get('flags', [])) or t['kind'] == 'board_list'
     sec = t.get('section') or ''
     sec = 'V or E' if sec == 'V or E' else (sec or '–')
-    src = {'inventory': 'Inventory', 'official_map': 'Official map', 'photo_proposed': 'Photo walk', 'board_list': 'Board list'}.get(t['kind'], t['kind'])
+    src = {'inventory': 'Inventory', 'official_map': 'Official map', 'photo_proposed': 'Photo walk', 'board_list': 'Committee list'}.get(t['kind'], t['kind'])
     notes = []
     if t.get('individuals', 1) and t.get('individuals', 1) > 1:
         notes.append(f"{t['individuals']} trees")
@@ -47,7 +47,7 @@ def row(t):
         notes.append(f'<a href="{e(t["video_url"])}">Video</a>')
     sci = e(t.get('scientific_name') or '')
     return (f'<tr><td class="num">{e(n)}</td><td><b>{e(t["common_name"])}</b><br><i>{sci}</i></td><td class="c">{e(sec)}</td>'
-            f'<td><span class="pill {ic}">{i}</span>{" <span class=chk title=\"On the board list\">board ✓</span>" if board else ""}</td>'
+            f'<td><span class="pill {ic}">{i}</span>{" <span class=chk title=\"On the committee list\">board ✓</span>" if board else ""}</td>'
             f'<td><span class="pill {wc}">{w}</span>{"<br><small>" + e(wn) + "</small>" if wn else ""}</td>'
             f'<td class="c">{photos.get(n, 0) or "–"}</td><td><small>{src}{"; " if notes else ""}{"; ".join(notes)}</small></td></tr>')
 
@@ -91,20 +91,20 @@ i{{color:var(--muted)}}small{{color:var(--muted)}}
 <div class="stats">
 <div class="stat"><b>{len(trees)}</b><span>records on the list</span></div>
 <div class="stat"><b>{inv_taxa}</b><span>taxa in the original inventory (25 needed)</span></div>
-<div class="stat"><b>{board_taxa}</b><span>taxa with the official map, photo walks and board list ({board_taxa - 2} to be safe)</span></div>
+<div class="stat"><b>{board_taxa}</b><span>taxa with the official map, photo walks and committee list ({board_taxa - 2} to be safe)</span></div>
 <div class="stat"><b>{placed_taxa}</b><span>taxa mapped from photo GPS</span></div>
 </div>
 <h2>Where we stand</h2>
 <div class="card"><ul>
-<li><b>Identification:</b> the board's Hills of Hingham list (Dec 9) matches 20 trees already on the map. It names the holly (18) as Chinese holly, confirms Alaskan yellow cedar for 10 and Turkey oak for 02 and 11, and adds six new ones: copper beech, panicle hydrangea, English yew, Brewer spruce, Nordmann fir and a flowering cherry (51 to 56).</li>
+<li><b>Identification:</b> the grounds committee's Hills of Hingham list (Jennifer Burtner, Dec 14) matches 20 trees already on the map. It names the holly (18) as Chinese holly, confirms Alaskan yellow cedar for 10 and Turkey oak for 02 and 11, and adds seven: copper beech, panicle hydrangea, English yew, Brewer spruce, Nordmann fir, the autumn-flowering cherry Barbara found in bloom, and Austrian pine (51 to 57).</li>
 <li><b>Settled from the photos:</b> 04 is the larch grove (the inventory says "11 in Section A"), European larch by cone and plaque. 45 and 49 belong to it. 01, the Bloodgood maple, stands left of the chapel front door and 27 to the right. 40 is an eastern white pine. 05 is a northern red oak.</li>
 <li><b>Still unnamed:</b> {len(needs_id)} records are marked "Needs ID" ({", ".join(needs_id)}).</li>
 <li><b>Not mapped yet:</b> {len(unplaced)} records have no pin ({", ".join(unplaced)}). Original photos or videos with location data will place most of them.</li>
 </ul></div>
 <h2>What's left before we apply</h2>
 <div class="card"><ol>
-<li><b>Map 25 or more taxa with scientific names.</b> {placed_taxa} are mapped from photo GPS now. The original photos and videos behind the board's Instagram reels will add the rest.</li>
-<li><b>Two possible renames:</b> is 06 a Norway or a Brewer spruce, and is 21 a balsam or a Nordmann fir? Look at the needles on the next walk.</li>
+<li><b>Map 25 or more taxa with scientific names.</b> {placed_taxa} are mapped from photo GPS now. The original photos and videos behind the Hills of Hingham reels will add the rest.</li>
+<li><b>Three checks on the next walk:</b> is 06 a Norway or a Brewer spruce, is 21 a balsam or a Nordmann fir, and which pine is the Austrian pine (42 or 22)? The needles answer all three.</li>
 <li><b>Arboretum plan,</b> 2 to 4 pages, adopted by the board.</li>
 <li><b>Name the arboretum manager</b> and the arborist we use.</li>
 <li><b>One tree event a year,</b> such as an Arbor Day walk, scheduled and written up.</li>
@@ -112,11 +112,11 @@ i{{color:var(--muted)}}small{{color:var(--muted)}}
 <li><b>The board president signs</b> the application. There is no fee, and decisions usually come in about four weeks.</li>
 </ol></div>
 <h2>The list</h2>
-<p><small>ID: <b>Confirmed</b>, <b>Likely</b>, or <b>Needs ID</b>. "board ✓" means the Dec 9 board list names the same tree. Map: <b>Mapped</b> from photo GPS, <b>Approximate</b> from the official map or the inventory note, or <b>Not mapped</b>.</small></p>
+<p><small>ID: <b>Confirmed</b>, <b>Likely</b>, or <b>Needs ID</b>. "board ✓" means the grounds committee's Dec 14 list names the same tree. Map: <b>Mapped</b> from photo GPS, <b>Approximate</b> from the official map or the inventory note, or <b>Not mapped</b>.</small></p>
 <div class="tw"><table><thead><tr><th>#</th><th>Tree</th><th class="c">Section</th><th>ID</th><th>Map</th><th class="c">Photos</th><th>Source and notes</th></tr></thead><tbody>
 {"".join(row(t) for t in trees)}
 </tbody></table></div>
-<p><small>Sources: the cemetery's tree inventory (B. Nicosia, Oct/Nov 2025), the official cemetery map, photo walks of Nov 2 2025 and Oct 24 2026, and the board's Hills of Hingham list of Dec 9 2026. No map position is guessed; trees without evidence stay "Not mapped".</small></p>
+<p><small>Sources: the cemetery's tree inventory (B. Nicosia, Oct/Nov 2025), the official cemetery map, photo walks of Nov 2 2025 and Oct 24 2026, and the grounds committee's Hills of Hingham list of Dec 14 2026 with its Instagram reels. No map position is guessed; trees without evidence stay "Not mapped".</small></p>
 </main></body></html>
 '''
 open('inventory.html', 'w', encoding='utf-8').write(page)

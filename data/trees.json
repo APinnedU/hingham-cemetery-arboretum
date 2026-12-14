@@ -2,7 +2,7 @@
  "generated": "2026-10-13",
  "project": "Hingham Cemetery Arboretum",
  "summary": {
-  "records": 56,
+  "records": 57,
   "inventory_rows": 32,
   "official_map_only_records": 7,
   "distinct_taxa_inventory_today": 25,
@@ -20,9 +20,9 @@
   "suggested": 8,
   "section_only": 24,
   "distinct_taxa_with_proposed_confirmed": 34,
-  "taxa_count_note": "Board list Dec 9 2026: inventory 25; with official map 30; with photo-proposed (A or B) 34; with the board list 39 (Brewer spruce and Nordmann fir may be 06 and 21 renamed, so count 2 fewer to be safe; the cherry is not counted until confirmed). Taxa with a photo-GPS pin and confidence A or B: 23.",
-  "board_list_records": 6,
-  "distinct_taxa_with_board_list": 39,
+  "taxa_count_note": "Board list Dec 9 2026: inventory 25; with official map 30; with photo-proposed (A or B) 34; with the board list 41 (Brewer spruce and Nordmann fir may be 06 and 21 renamed, so count 2 fewer to be safe; Austrian pine counts once whichever tree it is). Taxa with a photo-GPS pin and confidence A or B: 23.",
+  "board_list_records": 7,
+  "distinct_taxa_with_board_list": 41,
   "distinct_taxa_placed_from_photos": 23
  },
  "trees": [
@@ -978,7 +978,8 @@
    "flags": [
     "Treated as genus-only until verified",
     "May be the official map's Pinus cembra (icon J)",
-    "Dec 14 2026 review: IMG_1918: long needles in tufts with small cones, which does not fit ponderosa's big 3 to 6 in cones. Count the needles per bundle: 2 = red or Austrian pine, 3 = ponderosa."
+    "Dec 14 2026 review: IMG_1918: long needles in tufts with small cones, which does not fit ponderosa's big 3 to 6 in cones. Count the needles per bundle: 2 = red or Austrian pine, 3 = ponderosa.",
+    "Board list Dec 9 2026: the Dec 14 board list adds an Austrian pine (record 57). It may be this tree. Count the needles: 2 long stiff = Austrian or red; 3 = ponderosa."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -1876,7 +1877,8 @@
     "Needs field check"
    ],
    "flags": [
-    "Proposed new specimen from the Nov 2 2025 photos; not in the inventory. Confirm, name and number it on the walk."
+    "Proposed new specimen from the Nov 2 2025 photos; not in the inventory. Confirm, name and number it on the walk.",
+    "Board list Dec 9 2026: the Dec 14 board list adds an Austrian pine (record 57). It may be this tree. Count the needles: 2 long stiff = Austrian or red; 3 = ponderosa."
    ],
    "source": "Proposed Nov 18 2026 from the Nov 2 2025 photo walk",
    "story": "",
@@ -2292,7 +2294,7 @@
    "flags": [
     "Board list Dec 9 2026: not yet placed. The original photo or video (not the Instagram copy, which drops the location) will place it."
    ],
-   "source": "Board Hills of Hingham identification list, update of Dec 9 2026 (videos on Instagram @thehillsofhingham)",
+   "source": "Board Hills of Hingham identification list (Jennifer Burtner), updates of Dec 9 and Dec 14 2026 (videos on Instagram @thehillsofhingham)",
    "story": "",
    "id_tip": "",
    "season": "",
@@ -2333,7 +2335,7 @@
    "flags": [
     "Board list Dec 9 2026: not yet placed. The original photo or video (not the Instagram copy, which drops the location) will place it."
    ],
-   "source": "Board Hills of Hingham identification list, update of Dec 9 2026 (videos on Instagram @thehillsofhingham)",
+   "source": "Board Hills of Hingham identification list (Jennifer Burtner), updates of Dec 9 and Dec 14 2026 (videos on Instagram @thehillsofhingham)",
    "story": "",
    "id_tip": "",
    "season": "",
@@ -2374,7 +2376,7 @@
    "flags": [
     "Board list Dec 9 2026: not yet placed. The original photo or video (not the Instagram copy, which drops the location) will place it."
    ],
-   "source": "Board Hills of Hingham identification list, update of Dec 9 2026 (videos on Instagram @thehillsofhingham)",
+   "source": "Board Hills of Hingham identification list (Jennifer Burtner), updates of Dec 9 and Dec 14 2026 (videos on Instagram @thehillsofhingham)",
    "story": "",
    "id_tip": "",
    "season": "",
@@ -2416,7 +2418,7 @@
     "Board list Dec 9 2026: May be the same tree as 06 (inventory: weeping Norway spruce). Settle by the needles before counting both taxa.",
     "Board list Dec 9 2026: not yet placed. The original photo or video (not the Instagram copy, which drops the location) will place it."
    ],
-   "source": "Board Hills of Hingham identification list, update of Dec 9 2026 (videos on Instagram @thehillsofhingham)",
+   "source": "Board Hills of Hingham identification list (Jennifer Burtner), updates of Dec 9 and Dec 14 2026 (videos on Instagram @thehillsofhingham)",
    "story": "",
    "id_tip": "",
    "season": "",
@@ -2458,7 +2460,7 @@
     "Board list Dec 9 2026: May be the same tree as 21 (inventory: balsam fir). Settle on the walk before counting both taxa.",
     "Board list Dec 9 2026: not yet placed. The original photo or video (not the Instagram copy, which drops the location) will place it."
    ],
-   "source": "Board Hills of Hingham identification list, update of Dec 9 2026 (videos on Instagram @thehillsofhingham)",
+   "source": "Board Hills of Hingham identification list (Jennifer Burtner), updates of Dec 9 and Dec 14 2026 (videos on Instagram @thehillsofhingham)",
    "story": "",
    "id_tip": "",
    "season": "",
@@ -2477,8 +2479,8 @@
    "kind": "board_list",
    "section": "",
    "section_note": "Location not yet known",
-   "scientific_name": "Prunus x subhirtella 'Autumnalis' (probable)",
-   "common_name": "Flowering cherry, probably autumn-flowering Higan cherry",
+   "scientific_name": "Prunus x subhirtella 'Autumnalis'",
+   "common_name": "Autumn-flowering cherry (single pink)",
    "family": "Rosaceae",
    "origin_tag": "Non-native",
    "growth_type": "deciduous broadleaf",
@@ -2487,8 +2489,8 @@
    "location_status": "section_only",
    "lat": null,
    "lon": null,
-   "taxon_confidence": "C",
-   "taxon_confidence_reason": "Read from the cover frame of the board's reel only: pale pink semi-double flowers with deep pink buds on bare twigs among bare trees. A cherry in bloom on leafless wood in late fall or winter is the autumn-flowering Higan cherry. Confirm from the reel caption and the original video.",
+   "taxon_confidence": "B",
+   "taxon_confidence_reason": "On the board list of Dec 14 2026; Barbara found it in bloom in December (Larry, Dec 11). The reel cover shows pale pink flowers and deep pink buds on bare twigs, which fits.",
    "as_written": "",
    "notes_as_written": "",
    "tags": [
@@ -2497,10 +2499,10 @@
     "Not placed yet"
    ],
    "flags": [
-    "Board list Dec 9 2026: Recent find from the board's Instagram reel: https://www.instagram.com/reel/Dg0c-OYPgAQ/",
+    "Board list Dec 9 2026: Recent find, board reel: https://www.instagram.com/reel/Dg0c-OYPgAQ/",
     "Board list Dec 9 2026: not yet placed. The original photo or video (not the Instagram copy, which drops the location) will place it."
    ],
-   "source": "Board Hills of Hingham identification list, update of Dec 9 2026 (videos on Instagram @thehillsofhingham)",
+   "source": "Board Hills of Hingham identification list (Jennifer Burtner), updates of Dec 9 and Dec 14 2026 (videos on Instagram @thehillsofhingham)",
    "story": "",
    "id_tip": "",
    "season": "",
@@ -2513,6 +2515,48 @@
    "location_accuracy_m": null,
    "location_method": "",
    "video_url": "https://www.instagram.com/reel/Dg0c-OYPgAQ/"
+  },
+  {
+   "id": "57",
+   "number": "57",
+   "kind": "board_list",
+   "section": "",
+   "section_note": "Location not yet known",
+   "scientific_name": "Pinus nigra",
+   "common_name": "Austrian pine",
+   "family": "Pinaceae",
+   "origin_tag": "Non-native",
+   "growth_type": "evergreen conifer",
+   "individuals": 1,
+   "memorial": "",
+   "location_status": "section_only",
+   "lat": null,
+   "lon": null,
+   "taxon_confidence": "B",
+   "taxon_confidence_reason": "Added on the board list of Dec 14 2026. Probably a tree already photographed: 42 (north area, read as red or Austrian), 22 (recorded as ponderosa) or the two-needle pine in IMG_2465 and IMG_2467. The taxon counts once either way.",
+   "as_written": "",
+   "notes_as_written": "",
+   "tags": [
+    "Non-native",
+    "Board list",
+    "Not placed yet"
+   ],
+   "flags": [
+    "Board list Dec 9 2026: May be the same tree as 42, 22 or the IMG_2467 pine. Austrian pine: two stiff needles 4 to 6 in, gray-brown buds; red pine: needles snap cleanly when bent, red-brown buds.",
+    "Board list Dec 9 2026: not yet placed. The original photo or video (not the Instagram copy, which drops the location) will place it."
+   ],
+   "source": "Board Hills of Hingham identification list (Jennifer Burtner), updates of Dec 9 and Dec 14 2026 (videos on Instagram @thehillsofhingham)",
+   "story": "",
+   "id_tip": "",
+   "season": "",
+   "origin": "",
+   "rename_from": "",
+   "suggested_icon": "",
+   "suggestion_strength": "",
+   "taxon_key": "Pinus nigra",
+   "maintenance": "",
+   "location_accuracy_m": null,
+   "location_method": ""
   }
  ],
  "records": 50
