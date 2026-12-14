@@ -11,6 +11,19 @@ S = d['summary']
 AS_OF = 'December 14, 2026'
 e = html.escape
 
+VIEWRANK = {'whole tree': 0, 'canopy': 1, 'leaf': 2, 'flower': 2, 'fruit or nut': 3, 'cone': 3, 'plaque': 4, 'bark': 5,
+            'root flare': 6, 'tape measure': 8, 'duplicate': 9}
+CONFRANK = {'high': 0, 'medium': 1, 'low': 2}
+
+
+def best_photo(n):
+    """Same ranking as bestPhoto() in index.html (tools/add_table_thumbs_2026_12_14.py)."""
+    ps = [p for p in P if p.get('match_number') == n]
+    if not ps:
+        return None
+    return sorted(ps, key=lambda p: (VIEWRANK.get(p.get('view'), 7), CONFRANK.get(p.get('confidence'), 3)))[0]
+
+
 photos = {}
 for p in P:
     if p.get('match_number'):
@@ -46,7 +59,10 @@ def row(t):
     if t.get('video_url'):
         notes.append(f'<a href="{e(t["video_url"])}">Video</a>')
     sci = e(t.get('scientific_name') or '')
-    return (f'<tr><td class="num">{e(n)}</td><td><b>{e(t["common_name"])}</b><br><i>{sci}</i></td><td class="c">{e(sec)}</td>'
+    bp = best_photo(n)
+    img = (f'<a href="index.html#t{e(n)}"><img class="th" loading="lazy" src="{e(bp.get("thumb") or "photos/thumb/" + bp["file"])}" alt="{e(t["common_name"])}"></a>'
+           if bp else '<span class="th none" title="No photo yet"></span>')
+    return (f'<tr><td class="num">{e(n)}</td><td class="ph">{img}</td><td><b>{e(t["common_name"])}</b><br><i>{sci}</i></td><td class="c">{e(sec)}</td>'
             f'<td><span class="pill {ic}">{i}</span>{" <span class=chk title=\"On the committee list\">board ✓</span>" if board else ""}</td>'
             f'<td><span class="pill {wc}">{w}</span>{"<br><small>" + e(wn) + "</small>" if wn else ""}</td>'
             f'<td class="c">{photos.get(n, 0) or "–"}</td><td><small>{src}{"; " if notes else ""}{"; ".join(notes)}</small></td></tr>')
@@ -79,7 +95,7 @@ h1,h2{{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margi
 .card{{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px}}ol,ul{{padding-left:1.2em}}li{{margin:.25em 0}}
 .tw{{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}}
 table{{border-collapse:collapse;width:100%;min-width:760px;font-size:.95rem}}th,td{{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}}
-th{{position:sticky;top:0;background:var(--moss-soft);font-size:.8rem;text-transform:uppercase;letter-spacing:.03em}}td.num{{font-variant-numeric:tabular-nums;font-weight:700}}td.c,th.c{{text-align:center}}
+th{{position:sticky;top:0;background:var(--moss-soft);font-size:.8rem;text-transform:uppercase;letter-spacing:.03em}}td.num{{font-variant-numeric:tabular-nums;font-weight:700}}td.c,th.c{{text-align:center}}.th{{display:block;width:56px;height:56px;object-fit:cover;border-radius:8px;background:var(--moss-soft)}}.th.none{{opacity:.45}}td.ph{{width:60px}}
 i{{color:var(--muted)}}small{{color:var(--muted)}}
 .pill{{display:inline-block;padding:1px 8px;border-radius:999px;font-size:.8rem;font-weight:600;white-space:nowrap}}.pill.ok{{background:var(--okbg);color:var(--ok)}}.pill.warn{{background:var(--warnbg);color:var(--warn)}}.pill.no{{background:var(--nobg);color:var(--no)}}
 .chk{{font-size:.75rem;color:var(--ok);white-space:nowrap}}
@@ -113,7 +129,7 @@ i{{color:var(--muted)}}small{{color:var(--muted)}}
 </ol></div>
 <h2>The list</h2>
 <p><small>ID: <b>Confirmed</b>, <b>Likely</b>, or <b>Needs ID</b>. "board ✓" means the grounds committee's Dec 14 list names the same tree. Map: <b>Mapped</b> from photo GPS, <b>Approximate</b> from the official map or the inventory note, or <b>Not mapped</b>.</small></p>
-<div class="tw"><table><thead><tr><th>#</th><th>Tree</th><th class="c">Section</th><th>ID</th><th>Map</th><th class="c">Photos</th><th>Source and notes</th></tr></thead><tbody>
+<div class="tw"><table><thead><tr><th>#</th><th>Photo</th><th>Tree</th><th class="c">Section</th><th>ID</th><th>Map</th><th class="c">Photos</th><th>Source and notes</th></tr></thead><tbody>
 {"".join(row(t) for t in trees)}
 </tbody></table></div>
 <p><small>Sources: the cemetery's tree inventory (B. Nicosia, Oct/Nov 2025), the official cemetery map, photo walks of Nov 2 2025 and Oct 24 2026, and the grounds committee's Hills of Hingham list of Dec 14 2026 with its Instagram reels. No map position is guessed; trees without evidence stay "Not mapped".</small></p>
