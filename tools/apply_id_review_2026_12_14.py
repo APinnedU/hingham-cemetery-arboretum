@@ -10,6 +10,7 @@ No pin is invented: the only coordinate change (tree 01) is the median GPS of
 its own Oct 24 2026 photos, status photo_gps, the same method used for the
 other photo-placed trees. Idempotent: running it twice gives the same output.
 Run: python3 -I tools/apply_id_review_2026_12_14.py
+Order: run apply_board_list_2026_12_14.py after this one; it owns the summary counts.
 """
 import csv, json, os, re, statistics
 

@@ -2,11 +2,11 @@
  "generated": "2026-10-13",
  "project": "Hingham Cemetery Arboretum",
  "summary": {
-  "records": 50,
+  "records": 56,
   "inventory_rows": 32,
   "official_map_only_records": 7,
-  "distinct_taxa_inventory_today": 24,
-  "distinct_taxa_with_official_map": 29,
+  "distinct_taxa_inventory_today": 25,
+  "distinct_taxa_with_official_map": 30,
   "arbnet_minimum": 25,
   "genus_only_rows": [
    "03",
@@ -19,8 +19,11 @@
   "located_official_map": 7,
   "suggested": 8,
   "section_only": 24,
-  "distinct_taxa_with_proposed_confirmed": 33,
-  "taxa_count_note": "Dec 14 2026 review: inventory 24, plus official map 29, plus photo-proposed trees read at confidence A or B 33 (Picea abies, Pinus strobus, Pinus sylvestris, Tsuga canadensis)."
+  "distinct_taxa_with_proposed_confirmed": 34,
+  "taxa_count_note": "Board list Dec 9 2026: inventory 25; with official map 30; with photo-proposed (A or B) 34; with the board list 39 (Brewer spruce and Nordmann fir may be 06 and 21 renamed, so count 2 fewer to be safe; the cherry is not counted until confirmed). Taxa with a photo-GPS pin and confidence A or B: 23.",
+  "board_list_records": 6,
+  "distinct_taxa_with_board_list": 39,
+  "distinct_taxa_placed_from_photos": 23
  },
  "trees": [
   {
@@ -45,7 +48,8 @@
    "flags": [
     "Cultivar dropped on later list",
     "Dec 14 2026 review: 01 vs 27 settled: facing the chapel front door (IMG_0014), the deep purple-red maple is on the left, which is the inventory's \"01 Left of Ames Chapel\" (Bloodgood). On Oct 24 it still held dark red-purple leaves with red samaras (IMG_0296).",
-    "Dec 14 2026 review: Cultivar stays B: Bloodgood fits, but other purple Japanese maples look alike. A July check that the leaves hold deep red all summer closes it."
+    "Dec 14 2026 review: Cultivar stays B: Bloodgood fits, but other purple Japanese maples look alike. A July check that the leaves hold deep red all summer closes it.",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Japanese maple, Acer palmatum (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -96,7 +100,8 @@
     "Rename from Q. laevis to Q. cerris pending field check",
     "Same taxon as row 11 and map icon A",
     "Spelling: Quercia > Quercus",
-    "Photo GPS check: the GPS of 45 photos from the Nov 2 2025 walk (IMG_3164, IMG_0272, IMG_9174, IMG_0271, IMG_9175, IMG_0270, IMG_9176, IMG_0269, IMG_9177, IMG_0268, IMG_9178, IMG_0267, IMG_9179, IMG_0290, IMG_9156, IMG_9157, IMG_9158, IMG_0324, IMG_9159, IMG_9160, IMG_9161, IMG_0284, IMG_9162, IMG_0283, IMG_9163, IMG_0329, IMG_9164, IMG_0281, IMG_9165, IMG_0280, IMG_9166, IMG_9167, IMG_0333, IMG_9168, IMG_0277, IMG_9169, IMG_0276, IMG_9170, IMG_9171, IMG_0274, IMG_9172, IMG_0273, IMG_9173, IMG_0356, IMG_0254); phone GPS, about 10 m lands 18 m from this pin"
+    "Photo GPS check: the GPS of 45 photos from the Nov 2 2025 walk (IMG_3164, IMG_0272, IMG_9174, IMG_0271, IMG_9175, IMG_0270, IMG_9176, IMG_0269, IMG_9177, IMG_0268, IMG_9178, IMG_0267, IMG_9179, IMG_0290, IMG_9156, IMG_9157, IMG_9158, IMG_0324, IMG_9159, IMG_9160, IMG_9161, IMG_0284, IMG_9162, IMG_0283, IMG_9163, IMG_0329, IMG_9164, IMG_0281, IMG_9165, IMG_0280, IMG_9166, IMG_9167, IMG_0333, IMG_9168, IMG_0277, IMG_9169, IMG_0276, IMG_9170, IMG_9171, IMG_0274, IMG_9172, IMG_0273, IMG_9173, IMG_0356, IMG_0254); phone GPS, about 10 m lands 18 m from this pin",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Turkey oak, Quercus cerris (video posted). Matches this record."
    ],
    "rename_from": "Quercus laevis",
    "individuals": 1,
@@ -190,7 +195,8 @@
     "Photo GPS check: the GPS of 46 photos from the Nov 2 2025 walk (IMG_5749, IMG_9283, IMG_9290, IMG_9291, IMG_2525, IMG_2526, IMG_2527, IMG_9368, IMG_9369, IMG_9370, IMG_9371, IMG_9375, IMG_9376, IMG_9377, IMG_9378, IMG_9381, IMG_9382, IMG_9383, IMG_9384, IMG_9385, IMG_9386, IMG_9387, IMG_9388, IMG_9277, IMG_9278, IMG_9279, IMG_9280, IMG_9281, IMG_9282, IMG_2468, IMG_9284, IMG_2469, IMG_9285, IMG_9286, IMG_9287, IMG_2470, IMG_2471, IMG_9288, IMG_9289, IMG_9223, IMG_9270, IMG_9271, IMG_9272, IMG_9273, IMG_9276, IMG_2466); phone GPS, about 10 m lands 30 m from this pin",
     "Dec 14 2026 review: 04 is the grove, not one tree: the inventory reads \"Tamarack, American Larch, 11 in Section A\" on both sheets.",
     "Dec 14 2026 review: 45 and 49 are members of this grove, not alternatives to it. Their pins sit 15 m and 26 m outside the traced Section A line, and Section A is the nearest section to both; the traced lines are schematic.",
-    "Dec 14 2026 review: Field: count the larches in the grove (expect 11) and pick up a cone under each; any thumbnail-sized cone with 10 to 20 scales is a tamarack."
+    "Dec 14 2026 review: Field: count the larches in the grove (expect 11) and pick up a cone under each; any thumbnail-sized cone with 10 to 20 scales is a tamarack.",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names European larch, Larix decidua (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 11,
@@ -238,7 +244,8 @@
    "taxon_confidence": "A",
    "taxon_confidence_reason": "Common, well-marked native species.",
    "flags": [
-    "Dec 14 2026 review: Red oak vs pin or scarlet oak: IMG_4610 shows large broad blades with sinuses reaching about halfway to the midrib, which is northern red oak. Pin and scarlet oak cut past two-thirds in deep C-shaped sinuses. An acorn cap (shallow saucer = red, deep bowl with concentric rings = scarlet) would make it certain."
+    "Dec 14 2026 review: Red oak vs pin or scarlet oak: IMG_4610 shows large broad blades with sinuses reaching about halfway to the midrib, which is northern red oak. Pin and scarlet oak cut past two-thirds in deep C-shaped sinuses. An acorn cap (shallow saucer = red, deep bowl with concentric rings = scarlet) would make it certain.",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Northern red oak, Quercus rubra (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -279,7 +286,8 @@
    "taxon_confidence_reason": "Distinctive and easily verified; spelling corrected from 'abides'.",
    "flags": [
     "Spelling: Picea abides > Picea abies",
-    "Dec 14 2026 review: Section check: both photos (IMG_3103, IMG_9584) agree within 2 m. The spot is 44 m beyond the traced Section A line, with A the nearest section. 05 (red oak, Section A) is 3 m outside the same line, and the 45 and 49 larches are 15 m and 26 m outside it, so the traced A boundary on the Lincoln tomb hill is probably drawn too tight. Keep the photo position; confirm the section on the next walk."
+    "Dec 14 2026 review: Section check: both photos (IMG_3103, IMG_9584) agree within 2 m. The spot is 44 m beyond the traced Section A line, with A the nearest section. 05 (red oak, Section A) is 3 m outside the same line, and the 45 and 49 larches are 15 m and 26 m outside it, so the traced A boundary on the Lincoln tomb hill is probably drawn too tight. Keep the photo position; confirm the section on the next walk.",
+    "Board list Dec 9 2026: the board list names a Brewer spruce, \"the weeping spruce\" (record 54). It may be this tree. Needles flat and blunt = Brewer; four-sided and sharp = Norway."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -321,7 +329,8 @@
    "taxon_confidence_reason": "Common native; three trees noted.",
    "flags": [
     "Same taxon as map icon M",
-    "Photo GPS check: the GPS of 3 photos from the Nov 2 2025 walk (IMG_3795, IMG_4599, IMG_4616); phone GPS, about 10 m lands 31 m from this pin"
+    "Photo GPS check: the GPS of 3 photos from the Nov 2 2025 walk (IMG_3795, IMG_4599, IMG_4616); phone GPS, about 10 m lands 31 m from this pin",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Sugar maple, Acer saccharum (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 3,
@@ -411,7 +420,8 @@
    "taxon_confidence": "B",
    "taxon_confidence_reason": "Genus certain; the two catalpas are often mislabeled and C. speciosa is the commoner planted one in the Northeast.",
    "flags": [
-    "Confirm C. bignonioides vs C. speciosa"
+    "Confirm C. bignonioides vs C. speciosa",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Southern catalpa, Catalpa bignonioides (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -449,10 +459,11 @@
    "id_tip": "Flat sprays hang in vertical curtains from upswept limbs; round 1 cm cones with 4-6 pointed scales = Nootka; small oblong cones and white butterfly marks under glossy foliage = Thuja plicata; tiny oblong cones with sweet-smelling dull foliage = Thuja occidentalis 'Pendula'.",
    "story": "Its branches hang like wet green curtains, which made it a favorite mourning tree in Victorian cemeteries. In its Pacific Northwest home this species can live more than a thousand years.",
    "season": "winter weeping evergreen silhouette",
-   "taxon_confidence": "C",
-   "taxon_confidence_reason": "No mainstream weeping Thuja plicata cultivar exists; the weeping scale-leaf conifer usually planted here is Nootka cypress 'Pendula'. Needs a cone check.",
+   "taxon_confidence": "B",
+   "taxon_confidence_reason": "Botanist desk review proposed Callitropsis nootkatensis; the board list of Dec 9 2026 identifies the same.",
    "flags": [
-    "Probable misidentification: recorded as Thuja plicata (weeping)"
+    "Probable misidentification: recorded as Thuja plicata (weeping)",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Alaskan yellow cedar, Callitropsis nootkatensis (video posted). Matches this record."
    ],
    "rename_from": "Thuja plicata (weeping)",
    "individuals": 1,
@@ -495,7 +506,8 @@
    "taxon_confidence_reason": "Same reasoning as tree 02; second specimen of one taxon.",
    "flags": [
     "Same taxon as row 02 and map icon A",
-    "Photo GPS check: the GPS of 5 photos from the Nov 2 2025 walk (IMG_0580, IMG_0895, IMG_0944, IMG_7229, IMG_8067); phone GPS, about 10 m lands 26 m from this pin"
+    "Photo GPS check: the GPS of 5 photos from the Nov 2 2025 walk (IMG_0580, IMG_0895, IMG_0944, IMG_7229, IMG_8067); phone GPS, about 10 m lands 26 m from this pin",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Turkey oak, Quercus cerris (video posted). Matches this record."
    ],
    "rename_from": "Quercus laevis",
    "individuals": 1,
@@ -584,7 +596,8 @@
    "taxon_confidence": "A",
    "taxon_confidence_reason": "Named cultivar with documented origin; bracts and bark are easy to confirm.",
    "flags": [
-    "Susceptible to powdery mildew; monitor"
+    "Susceptible to powdery mildew; monitor",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Dogwood Appalachian Spring, Cornus florida 'Appalachian Spring' (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -670,7 +683,8 @@
    "taxon_confidence_reason": "'Liberty' is unambiguous as the American Liberty program; which of the six clones is unknown.",
    "flags": [
     "Correct label: Ulmus americana 'American Liberty' (clonal multiclone, not seed-grown)",
-    "Monitor for Dutch elm disease; resistance is moderate"
+    "Monitor for Dutch elm disease; resistance is moderate",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names American elm, Ulmus americana (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -714,7 +728,8 @@
    "taxon_confidence_reason": "Distinctive species; American beech differs by toothed leaves with 11-15 vein pairs.",
    "flags": [
     "Same taxon as map icon D (different location)",
-    "Check for beech leaf disease and beech bark disease"
+    "Check for beech leaf disease and beech bark disease",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names European beech, Fagus sylvatica (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -782,8 +797,8 @@
    "section_note": "",
    "as_written": "Ilex, Holly",
    "notes_as_written": "",
-   "scientific_name": "Ilex sp.",
-   "common_name": "Holly (not yet identified)",
+   "scientific_name": "Ilex cornuta",
+   "common_name": "Chinese holly",
    "family": "Aquifoliaceae",
    "origin": "Unknown until identified; American holly would be native to coastal Massachusetts",
    "origin_tag": "Unknown",
@@ -791,11 +806,12 @@
    "id_tip": "Dull olive-green spiny leaves and a pyramid shape = Ilex opaca (native); glossy very dark leaves = English holly or a Meserve blue holly; small spineless leaves = Japanese holly.",
    "story": "Holly keeps its leaves all year and its red berries through the holidays, which is why it has decorated winter homes for two thousand years. American holly grows wild along our coast, and this may be the cemetery's native one.",
    "season": "winter red berries and evergreen leaves",
-   "taxon_confidence": "C",
-   "taxon_confidence_reason": "Genus only. Only female trees bear fruit.",
+   "taxon_confidence": "B",
+   "taxon_confidence_reason": "Board list of Dec 9 2026 names Chinese holly; 18 is the only holly on record and IMG_9425 shows glossy leaves with few spines, which fits.",
    "flags": [
     "Genus-only row, excluded from the taxa count",
-    "Dec 14 2026 review: IMG_9425: leaves very glossy, dark, narrow, with few spines, and a heavy berry set. American holly (Ilex opaca) leaves are matte, so this is more likely English holly or a hybrid such as Foster or Nellie R. Stevens. Bring a leaf: count the spines and check the gloss."
+    "Dec 14 2026 review: IMG_9425: leaves very glossy, dark, narrow, with few spines, and a heavy berry set. American holly (Ilex opaca) leaves are matte, so this is more likely English holly or a hybrid such as Foster or Nellie R. Stevens. Bring a leaf: count the spines and check the gloss.",
+    "Board list Dec 9 2026: the board list names Chinese holly (Ilex cornuta); assigned to 18, the only holly on record. Confirm with the original photo's location."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -810,10 +826,9 @@
    "tags": [
     "Origin unknown",
     "Broadleaf evergreen",
-    "Winter interest",
-    "Needs field ID"
+    "Winter interest"
    ],
-   "taxon_key": null,
+   "taxon_key": "Ilex cornuta",
    "maintenance": ""
   },
   {
@@ -879,7 +894,8 @@
    "taxon_confidence": "A",
    "taxon_confidence_reason": "Unmistakable.",
    "flags": [
-    "Note sex: female trees drop foul-smelling seeds in fall"
+    "Note sex: female trees drop foul-smelling seeds in fall",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Ginkgo, Ginkgo biloba (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -919,7 +935,8 @@
    "taxon_confidence": "B",
    "taxon_confidence_reason": "Check against Fraser fir and white fir, which nurseries substitute; resin blisters and short needles with round scars confirm.",
    "flags": [
-    "Short-lived and heat-stressed in coastal zone 7; plan a successor"
+    "Short-lived and heat-stressed in coastal zone 7; plan a successor",
+    "Board list Dec 9 2026: the board list names a Nordmann (Caucasian) fir (record 55). It may be this tree. Resin blisters and fragrant needles = balsam; glossy dark needles notched at the tip = Nordmann."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -1098,7 +1115,8 @@
    "flags": [
     "Spelling: Lireodendron > Liriodendron",
     "Same taxon as map icon K",
-    "Photo GPS check: the GPS of 3 photos from the Nov 2 2025 walk (IMG_1933, IMG_2599, IMG_4953); phone GPS, about 10 m lands 30 m from this pin"
+    "Photo GPS check: the GPS of 3 photos from the Nov 2 2025 walk (IMG_1933, IMG_2599, IMG_4953); phone GPS, about 10 m lands 30 m from this pin",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Tulip poplar, Liriodendron tulipifera (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -1145,7 +1163,9 @@
    "season": "fall color gold to rust, winter mottled bark",
    "taxon_confidence": "A",
    "taxon_confidence_reason": "Distinctive; easily separated from elm by symmetrical leaf base.",
-   "flags": [],
+   "flags": [
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Japanese zelkova, Zelkova serrata (video posted). Matches this record."
+   ],
    "rename_from": "",
    "individuals": 1,
    "memorial": "",
@@ -1186,7 +1206,8 @@
    "taxon_confidence_reason": "Species certain; cultivar unknown but noted as different from tree 01.",
    "flags": [
     "Record summer leaf color and habit to name the cultivar",
-    "Dec 14 2026 review: 27 is the maple on the right of the chapel door, by the side steps. Its Oct 24 leaves were green on red stalks (IMG_9236 to 9238); the Nov 2 2025 photos at the same spot show bright scarlet-orange fall color, not Bloodgood purple. Name the cultivar from July leaf color and habit."
+    "Dec 14 2026 review: 27 is the maple on the right of the chapel door, by the side steps. Its Oct 24 leaves were green on red stalks (IMG_9236 to 9238); the Nov 2 2025 photos at the same spot show bright scarlet-orange fall color, not Bloodgood purple. Name the cultivar from July leaf color and habit.",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Japanese maple, Acer palmatum (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -1229,7 +1250,8 @@
     "Genus-only row, excluded from the taxa count",
     "Probably the official map's icon N",
     "Photo GPS check: the GPS of 2 photos from the Nov 2 2025 walk (IMG_0028, IMG_4382); phone GPS, about 10 m lands 23 m from this pin",
-    "Dec 14 2026 review: IMG_0028: heart-shaped, finely toothed leaves of modest size. Measure a leaf: under 3 in across = littleleaf linden (Tilia cordata), 4 to 6 in = American basswood (Tilia americana)."
+    "Dec 14 2026 review: IMG_0028: heart-shaped, finely toothed leaves of modest size. Measure a leaf: under 3 in across = littleleaf linden (Tilia cordata), 4 to 6 in = American basswood (Tilia americana).",
+    "Board list Dec 9 2026: the board list names a European linden (Tilia x europaea). Two lindens are on record (28, 46); the original photo's location will say which one, then name it."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -1278,7 +1300,8 @@
    "taxon_confidence_reason": "Easily confirmed by milky sap.",
    "flags": [
     "Invasive in Massachusetts; do not feature on the tour or replace in kind",
-    "Also present in Section A"
+    "Also present in Section A",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Norway maple, Acer platanoides (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 2,
@@ -1321,7 +1344,8 @@
    "taxon_confidence_reason": "Distinctive habit; two trees recorded.",
    "flags": [
     "Same taxon as map icon C (different location on the map)",
-    "Check for beech leaf disease"
+    "Check for beech leaf disease",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Weeping green beech, Fagus sylvatica 'Pendula' (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 2,
@@ -1365,7 +1389,8 @@
    "taxon_confidence": "A",
    "taxon_confidence_reason": "Unmistakable in bloom; planted in memory of Sue Bush.",
    "flags": [
-    "Not a Massachusetts native per Go Botany"
+    "Not a Massachusetts native per Go Botany",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Eastern redbud, Cercis canadensis (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -1407,7 +1432,8 @@
    "taxon_confidence": "B",
    "taxon_confidence_reason": "Cultivar verifiable only by flower color in April; planting record (Derby Academy gift) supports it.",
    "flags": [
-    "Originally registered as 'Appalachia'; 'Appalachian Red' is the accepted cultivar name"
+    "Originally registered as 'Appalachia'; 'Appalachian Red' is the accepted cultivar name",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Redbud Appalachian Red, Cercis canadensis 'Appalachian Red' (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -1494,7 +1520,8 @@
    "taxon_confidence_reason": "Same taxon as tree 30, but the official map puts this icon far from Section B, so it may be a third weeping beech or a map placement quirk.",
    "flags": [
     "Spelling on map: Fagus pendula > Fagus sylvatica 'Pendula'",
-    "Same taxon as row 30; confirm whether it is one of the two Cinda Day trees"
+    "Same taxon as row 30; confirm whether it is one of the two Cinda Day trees",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Weeping green beech, Fagus sylvatica 'Pendula' (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -1538,7 +1565,8 @@
    "taxon_confidence_reason": "Same taxon as tree 16 (Section V); this is a different location, so likely a second specimen.",
    "flags": [
     "Same taxon as row 16; confirm the tree still stands",
-    "Photo GPS check: the GPS of 2 photos from the Nov 2 2025 walk (IMG_4794, IMG_6101); phone GPS, about 10 m lands 26 m from this pin"
+    "Photo GPS check: the GPS of 2 photos from the Nov 2 2025 walk (IMG_4794, IMG_6101); phone GPS, about 10 m lands 26 m from this pin",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names European beech, Fagus sylvatica (video posted). Matches this record."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -1766,7 +1794,8 @@
    ],
    "flags": [
     "Proposed new specimen from the Nov 2 2025 photos; not in the inventory. Confirm, name and number it on the walk.",
-    "Dec 14 2026 review: Pine species settled: eastern white pine. The \"small egg-shaped cones\" conflict came from IMG_2465 and IMG_2467, a trunk 21 m from this pin with reddish flat-plated bark, which is a two-needle pine (probably one of the knoll pines with 44). Those two photos are unlinked from 40."
+    "Dec 14 2026 review: Pine species settled: eastern white pine. The \"small egg-shaped cones\" conflict came from IMG_2465 and IMG_2467, a trunk 21 m from this pin with reddish flat-plated bark, which is a two-needle pine (probably one of the knoll pines with 44). Those two photos are unlinked from 40.",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Eastern white pine, Pinus strobus (video posted). Matches this record."
    ],
    "source": "Proposed Nov 18 2026 from the Nov 2 2025 photo walk",
    "story": "",
@@ -1806,7 +1835,8 @@
     "Needs field check"
    ],
    "flags": [
-    "Proposed new specimen from the Nov 2 2025 photos; not in the inventory. Confirm, name and number it on the walk."
+    "Proposed new specimen from the Nov 2 2025 photos; not in the inventory. Confirm, name and number it on the walk.",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Northern red oak, Quercus rubra (video posted). Matches this record."
    ],
    "source": "Proposed Nov 18 2026 from the Nov 2 2025 photo walk",
    "story": "",
@@ -1886,7 +1916,8 @@
     "Needs field check"
    ],
    "flags": [
-    "Proposed new specimen from the Nov 2 2025 photos; not in the inventory. Confirm, name and number it on the walk."
+    "Proposed new specimen from the Nov 2 2025 photos; not in the inventory. Confirm, name and number it on the walk.",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Japanese maple, Acer palmatum (video posted). Matches this record."
    ],
    "source": "Proposed Nov 18 2026 from the Nov 2 2025 photo walk",
    "story": "",
@@ -1930,7 +1961,8 @@
    "flags": [
     "Proposed new specimen from the Oct 24 2026 photo walk; not in the inventory. Confirm, name and number it on the walk.",
     "Alternatives named by the readers: 39",
-    "Photo GPS check: the GPS of 54 photos from the Nov 2 2025 walk (IMG_9193, IMG_9194, IMG_2392, IMG_2393, IMG_2394, IMG_9195, IMG_2395, IMG_2396, IMG_9196, IMG_9197, IMG_2397, IMG_9198, IMG_9199, IMG_2398, IMG_2399, IMG_9200, IMG_9201, IMG_9202, IMG_9203, IMG_9204, IMG_2400, IMG_9205, IMG_2401, IMG_2402, IMG_2403, IMG_2404, IMG_2405, IMG_2406, IMG_2407, IMG_2408, IMG_9207, IMG_2409, IMG_9208, IMG_2410, IMG_2411, IMG_9210, IMG_9211, IMG_9212, IMG_9214, IMG_9215, IMG_9216, IMG_9217, IMG_2423, IMG_9180, IMG_9181, IMG_9182, IMG_9183, IMG_9184, IMG_9185, IMG_9186, IMG_9187, IMG_9188, IMG_9189, IMG_9190); phone GPS, about 10 m lands 2 m from this pin"
+    "Photo GPS check: the GPS of 54 photos from the Nov 2 2025 walk (IMG_9193, IMG_9194, IMG_2392, IMG_2393, IMG_2394, IMG_9195, IMG_2395, IMG_2396, IMG_9196, IMG_9197, IMG_2397, IMG_9198, IMG_9199, IMG_2398, IMG_2399, IMG_9200, IMG_9201, IMG_9202, IMG_9203, IMG_9204, IMG_2400, IMG_9205, IMG_2401, IMG_2402, IMG_2403, IMG_2404, IMG_2405, IMG_2406, IMG_2407, IMG_2408, IMG_9207, IMG_2409, IMG_9208, IMG_2410, IMG_2411, IMG_9210, IMG_9211, IMG_9212, IMG_9214, IMG_9215, IMG_9216, IMG_9217, IMG_2423, IMG_9180, IMG_9181, IMG_9182, IMG_9183, IMG_9184, IMG_9185, IMG_9186, IMG_9187, IMG_9188, IMG_9189, IMG_9190); phone GPS, about 10 m lands 2 m from this pin",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Scots pine, Pinus sylvestris (video posted). Matches this record."
    ],
    "source": "Proposed Nov 18 2026 from the Oct 24 2026 photo walk",
    "story": "",
@@ -1977,7 +2009,8 @@
    "flags": [
     "Proposed new specimen from the Oct 24 2026 photo walk; not in the inventory. Confirm, name and number it on the walk.",
     "Photo GPS check: the GPS of 50 photos from the Nov 2 2025 walk (IMG_9365, IMG_9366, IMG_9367, IMG_9372, IMG_9373, IMG_9374, IMG_9379, IMG_9380, IMG_2508, IMG_2509, IMG_9340, IMG_9341, IMG_2510, IMG_2511, IMG_2512, IMG_2513, IMG_9342, IMG_2514, IMG_9343, IMG_9344, IMG_9345, IMG_9346, IMG_9347, IMG_9348, IMG_9349, IMG_9350, IMG_9351, IMG_2515, IMG_9352, IMG_2516, IMG_9353, IMG_9354, IMG_9355, IMG_9356, IMG_9357, IMG_9359, IMG_9360, IMG_9361, IMG_2517, IMG_2518, IMG_9358, IMG_2519, IMG_2520, IMG_2521, IMG_2522, IMG_2523, IMG_2524, IMG_9362, IMG_9363, IMG_9364); phone GPS, about 10 m lands 8 m from this pin",
-    "Dec 14 2026 review: Member of the 04 larch grove (\"11 in Section A\"); keep its own number only if the board wants plaqued trees numbered individually."
+    "Dec 14 2026 review: Member of the 04 larch grove (\"11 in Section A\"); keep its own number only if the board wants plaqued trees numbered individually.",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names European larch, Larix decidua (video posted). Matches this record."
    ],
    "source": "Proposed Nov 18 2026 from the Oct 24 2026 photo walk",
    "story": "",
@@ -2024,7 +2057,8 @@
    "flags": [
     "Proposed new specimen from the Oct 24 2026 photo walk; not in the inventory. Confirm, name and number it on the walk.",
     "Alternatives named by the readers: 04; 28; 35",
-    "Photo GPS check: the GPS of 43 photos from the Nov 2 2025 walk (IMG_2424, IMG_2425, IMG_2426, IMG_9262, IMG_2442, IMG_2443, IMG_2444, IMG_9263, IMG_9264, IMG_9265, IMG_9266, IMG_9267, IMG_2427, IMG_2428, IMG_2429, IMG_2430, IMG_2431, IMG_2432, IMG_2433, IMG_2434, IMG_2435, IMG_2436, IMG_2437, IMG_2438, IMG_2439, IMG_2448, IMG_2449, IMG_2450, IMG_2451, IMG_2452, IMG_2457 2, IMG_2457, IMG_2458, IMG_2459, IMG_2460, IMG_2461, IMG_2462, IMG_2463, IMG_2464, IMG_9268, IMG_9269, IMG_9191, IMG_9192); phone GPS, about 10 m lands 5 m from this pin"
+    "Photo GPS check: the GPS of 43 photos from the Nov 2 2025 walk (IMG_2424, IMG_2425, IMG_2426, IMG_9262, IMG_2442, IMG_2443, IMG_2444, IMG_9263, IMG_9264, IMG_9265, IMG_9266, IMG_9267, IMG_2427, IMG_2428, IMG_2429, IMG_2430, IMG_2431, IMG_2432, IMG_2433, IMG_2434, IMG_2435, IMG_2436, IMG_2437, IMG_2438, IMG_2439, IMG_2448, IMG_2449, IMG_2450, IMG_2451, IMG_2452, IMG_2457 2, IMG_2457, IMG_2458, IMG_2459, IMG_2460, IMG_2461, IMG_2462, IMG_2463, IMG_2464, IMG_9268, IMG_9269, IMG_9191, IMG_9192); phone GPS, about 10 m lands 5 m from this pin",
+    "Board list Dec 9 2026: the board list names a European linden (Tilia x europaea). Two lindens are on record (28, 46); the original photo's location will say which one, then name it."
    ],
    "source": "Proposed Nov 18 2026 from the Oct 24 2026 photo walk",
    "story": "",
@@ -2070,7 +2104,8 @@
    ],
    "flags": [
     "Proposed new specimen from the Oct 24 2026 photo walk; not in the inventory. Confirm, name and number it on the walk.",
-    "Photo GPS check: the GPS of 29 photos from the Nov 2 2025 walk (IMG_9292, IMG_9293, IMG_2472, IMG_9294, IMG_2473, IMG_9295, IMG_2474, IMG_2475, IMG_9296, IMG_2476, IMG_9297, IMG_2477, IMG_9298, IMG_2478, IMG_2479, IMG_9299, IMG_2480, IMG_2481, IMG_9300, IMG_9301, IMG_9302, IMG_9303, IMG_9304, IMG_9305, IMG_9306, IMG_9307, IMG_9308, IMG_9309, IMG_9310); phone GPS, about 10 m lands 0 m from this pin"
+    "Photo GPS check: the GPS of 29 photos from the Nov 2 2025 walk (IMG_9292, IMG_9293, IMG_2472, IMG_9294, IMG_2473, IMG_9295, IMG_2474, IMG_2475, IMG_9296, IMG_2476, IMG_9297, IMG_2477, IMG_9298, IMG_2478, IMG_2479, IMG_9299, IMG_2480, IMG_2481, IMG_9300, IMG_9301, IMG_9302, IMG_9303, IMG_9304, IMG_9305, IMG_9306, IMG_9307, IMG_9308, IMG_9309, IMG_9310); phone GPS, about 10 m lands 0 m from this pin",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names Norway spruce, Picea abies (video posted). Matches this record."
    ],
    "source": "Proposed Nov 18 2026 from the Oct 24 2026 photo walk",
    "story": "",
@@ -2163,7 +2198,8 @@
    "flags": [
     "Proposed new specimen from the Oct 24 2026 photo walk; not in the inventory. Confirm, name and number it on the walk.",
     "Photo GPS check: the GPS of 11 photos from the Nov 2 2025 walk (IMG_9389, IMG_9390, IMG_9391, IMG_9392, IMG_9393, IMG_9394, IMG_9395, IMG_9396, IMG_9397, IMG_9398, IMG_9399); phone GPS, about 10 m lands 0 m from this pin",
-    "Dec 14 2026 review: Member of the 04 larch grove (\"11 in Section A\"); keep its own number only if the board wants plaqued trees numbered individually."
+    "Dec 14 2026 review: Member of the 04 larch grove (\"11 in Section A\"); keep its own number only if the board wants plaqued trees numbered individually.",
+    "Board list Dec 9 2026: the board's Hills of Hingham list names European larch, Larix decidua (video posted). Matches this record."
    ],
    "source": "Proposed Nov 18 2026 from the Oct 24 2026 photo walk",
    "story": "",
@@ -2227,6 +2263,256 @@
     "lon": -70.8867767,
     "distance_m": 0
    }
+  },
+  {
+   "id": "51",
+   "number": "51",
+   "kind": "board_list",
+   "section": "",
+   "section_note": "Location not yet known",
+   "scientific_name": "Fagus sylvatica f. purpurea",
+   "common_name": "Copper beech",
+   "family": "Fagaceae",
+   "origin_tag": "Non-native",
+   "growth_type": "deciduous broadleaf",
+   "individuals": 1,
+   "memorial": "",
+   "location_status": "section_only",
+   "lat": null,
+   "lon": null,
+   "taxon_confidence": "A",
+   "taxon_confidence_reason": "Named on the board list (Dec 9 2026).",
+   "as_written": "",
+   "notes_as_written": "",
+   "tags": [
+    "Non-native",
+    "Board list",
+    "Not placed yet"
+   ],
+   "flags": [
+    "Board list Dec 9 2026: not yet placed. The original photo or video (not the Instagram copy, which drops the location) will place it."
+   ],
+   "source": "Board Hills of Hingham identification list, update of Dec 9 2026 (videos on Instagram @thehillsofhingham)",
+   "story": "",
+   "id_tip": "",
+   "season": "",
+   "origin": "",
+   "rename_from": "",
+   "suggested_icon": "",
+   "suggestion_strength": "",
+   "taxon_key": "Fagus sylvatica f. purpurea",
+   "maintenance": "",
+   "location_accuracy_m": null,
+   "location_method": ""
+  },
+  {
+   "id": "52",
+   "number": "52",
+   "kind": "board_list",
+   "section": "",
+   "section_note": "Location not yet known",
+   "scientific_name": "Hydrangea paniculata",
+   "common_name": "Panicle hydrangea",
+   "family": "Hydrangeaceae",
+   "origin_tag": "Non-native",
+   "growth_type": "deciduous shrub",
+   "individuals": 1,
+   "memorial": "",
+   "location_status": "section_only",
+   "lat": null,
+   "lon": null,
+   "taxon_confidence": "A",
+   "taxon_confidence_reason": "Named on the board list (Dec 9 2026). A woody shrub, which ArbNet counts.",
+   "as_written": "",
+   "notes_as_written": "",
+   "tags": [
+    "Non-native",
+    "Board list",
+    "Not placed yet"
+   ],
+   "flags": [
+    "Board list Dec 9 2026: not yet placed. The original photo or video (not the Instagram copy, which drops the location) will place it."
+   ],
+   "source": "Board Hills of Hingham identification list, update of Dec 9 2026 (videos on Instagram @thehillsofhingham)",
+   "story": "",
+   "id_tip": "",
+   "season": "",
+   "origin": "",
+   "rename_from": "",
+   "suggested_icon": "",
+   "suggestion_strength": "",
+   "taxon_key": "Hydrangea paniculata",
+   "maintenance": "",
+   "location_accuracy_m": null,
+   "location_method": ""
+  },
+  {
+   "id": "53",
+   "number": "53",
+   "kind": "board_list",
+   "section": "",
+   "section_note": "Location not yet known",
+   "scientific_name": "Taxus baccata",
+   "common_name": "English yew",
+   "family": "Taxaceae",
+   "origin_tag": "Non-native",
+   "growth_type": "evergreen conifer",
+   "individuals": 1,
+   "memorial": "",
+   "location_status": "section_only",
+   "lat": null,
+   "lon": null,
+   "taxon_confidence": "B",
+   "taxon_confidence_reason": "Named on the board list (Dec 9 2026). Yews are often hybrids (Taxus x media); check the needle tips and the bud scales.",
+   "as_written": "",
+   "notes_as_written": "",
+   "tags": [
+    "Non-native",
+    "Board list",
+    "Not placed yet"
+   ],
+   "flags": [
+    "Board list Dec 9 2026: not yet placed. The original photo or video (not the Instagram copy, which drops the location) will place it."
+   ],
+   "source": "Board Hills of Hingham identification list, update of Dec 9 2026 (videos on Instagram @thehillsofhingham)",
+   "story": "",
+   "id_tip": "",
+   "season": "",
+   "origin": "",
+   "rename_from": "",
+   "suggested_icon": "",
+   "suggestion_strength": "",
+   "taxon_key": "Taxus baccata",
+   "maintenance": "",
+   "location_accuracy_m": null,
+   "location_method": ""
+  },
+  {
+   "id": "54",
+   "number": "54",
+   "kind": "board_list",
+   "section": "",
+   "section_note": "Location not yet known",
+   "scientific_name": "Picea breweriana",
+   "common_name": "Brewer spruce",
+   "family": "Pinaceae",
+   "origin_tag": "Non-native",
+   "growth_type": "evergreen conifer",
+   "individuals": 1,
+   "memorial": "",
+   "location_status": "section_only",
+   "lat": null,
+   "lon": null,
+   "taxon_confidence": "B",
+   "taxon_confidence_reason": "Named on the board list (Dec 9 2026) as \"the weeping spruce\". May be the inventory's 06 weeping Norway spruce.",
+   "as_written": "",
+   "notes_as_written": "",
+   "tags": [
+    "Non-native",
+    "Board list",
+    "Not placed yet"
+   ],
+   "flags": [
+    "Board list Dec 9 2026: May be the same tree as 06 (inventory: weeping Norway spruce). Settle by the needles before counting both taxa.",
+    "Board list Dec 9 2026: not yet placed. The original photo or video (not the Instagram copy, which drops the location) will place it."
+   ],
+   "source": "Board Hills of Hingham identification list, update of Dec 9 2026 (videos on Instagram @thehillsofhingham)",
+   "story": "",
+   "id_tip": "",
+   "season": "",
+   "origin": "",
+   "rename_from": "",
+   "suggested_icon": "",
+   "suggestion_strength": "",
+   "taxon_key": "Picea breweriana",
+   "maintenance": "",
+   "location_accuracy_m": null,
+   "location_method": ""
+  },
+  {
+   "id": "55",
+   "number": "55",
+   "kind": "board_list",
+   "section": "",
+   "section_note": "Location not yet known",
+   "scientific_name": "Abies nordmanniana",
+   "common_name": "Nordmann fir (Caucasian fir)",
+   "family": "Pinaceae",
+   "origin_tag": "Non-native",
+   "growth_type": "evergreen conifer",
+   "individuals": 1,
+   "memorial": "",
+   "location_status": "section_only",
+   "lat": null,
+   "lon": null,
+   "taxon_confidence": "B",
+   "taxon_confidence_reason": "Named on the board list (Dec 9 2026). May be the inventory's 21 balsam fir.",
+   "as_written": "",
+   "notes_as_written": "",
+   "tags": [
+    "Non-native",
+    "Board list",
+    "Not placed yet"
+   ],
+   "flags": [
+    "Board list Dec 9 2026: May be the same tree as 21 (inventory: balsam fir). Settle on the walk before counting both taxa.",
+    "Board list Dec 9 2026: not yet placed. The original photo or video (not the Instagram copy, which drops the location) will place it."
+   ],
+   "source": "Board Hills of Hingham identification list, update of Dec 9 2026 (videos on Instagram @thehillsofhingham)",
+   "story": "",
+   "id_tip": "",
+   "season": "",
+   "origin": "",
+   "rename_from": "",
+   "suggested_icon": "",
+   "suggestion_strength": "",
+   "taxon_key": "Abies nordmanniana",
+   "maintenance": "",
+   "location_accuracy_m": null,
+   "location_method": ""
+  },
+  {
+   "id": "56",
+   "number": "56",
+   "kind": "board_list",
+   "section": "",
+   "section_note": "Location not yet known",
+   "scientific_name": "Prunus x subhirtella 'Autumnalis' (probable)",
+   "common_name": "Flowering cherry, probably autumn-flowering Higan cherry",
+   "family": "Rosaceae",
+   "origin_tag": "Non-native",
+   "growth_type": "deciduous broadleaf",
+   "individuals": 1,
+   "memorial": "",
+   "location_status": "section_only",
+   "lat": null,
+   "lon": null,
+   "taxon_confidence": "C",
+   "taxon_confidence_reason": "Read from the cover frame of the board's reel only: pale pink semi-double flowers with deep pink buds on bare twigs among bare trees. A cherry in bloom on leafless wood in late fall or winter is the autumn-flowering Higan cherry. Confirm from the reel caption and the original video.",
+   "as_written": "",
+   "notes_as_written": "",
+   "tags": [
+    "Non-native",
+    "Board list",
+    "Not placed yet"
+   ],
+   "flags": [
+    "Board list Dec 9 2026: Recent find from the board's Instagram reel: https://www.instagram.com/reel/Dg0c-OYPgAQ/",
+    "Board list Dec 9 2026: not yet placed. The original photo or video (not the Instagram copy, which drops the location) will place it."
+   ],
+   "source": "Board Hills of Hingham identification list, update of Dec 9 2026 (videos on Instagram @thehillsofhingham)",
+   "story": "",
+   "id_tip": "",
+   "season": "",
+   "origin": "",
+   "rename_from": "",
+   "suggested_icon": "",
+   "suggestion_strength": "",
+   "taxon_key": "Prunus x subhirtella 'Autumnalis'",
+   "maintenance": "",
+   "location_accuracy_m": null,
+   "location_method": "",
+   "video_url": "https://www.instagram.com/reel/Dg0c-OYPgAQ/"
   }
  ],
  "records": 50
