@@ -2,7 +2,7 @@
  "generated": "2026-10-13",
  "project": "Hingham Cemetery Arboretum",
  "summary": {
-  "records": 39,
+  "records": 50,
   "inventory_rows": 32,
   "official_map_only_records": 7,
   "distinct_taxa_inventory_today": 24,
@@ -18,7 +18,9 @@
   ],
   "located_official_map": 7,
   "suggested": 8,
-  "section_only": 24
+  "section_only": 24,
+  "distinct_taxa_with_proposed_confirmed": 33,
+  "taxa_count_note": "Dec 14 2026 review: inventory 24, plus official map 29, plus photo-proposed trees read at confidence A or B 33 (Picea abies, Pinus strobus, Pinus sylvestris, Tsuga canadensis)."
  },
  "trees": [
   {
@@ -42,18 +44,18 @@
    "taxon_confidence_reason": "Species certain; cultivar name present on the first list only. Verify summer leaf color.",
    "flags": [
     "Cultivar dropped on later list",
-    "Distinct from row 27",
-    "Photo GPS check: the GPS of 32 photos from the Nov 2 2025 walk (IMG_7600, IMG_9841, IMG_9232, IMG_9233, IMG_9234, IMG_9235, IMG_0013, IMG_9141, IMG_0014, IMG_9142, IMG_0016, IMG_9143, IMG_9144, IMG_0017, IMG_9145, IMG_0300 2, IMG_9146, IMG_0299, IMG_9147, IMG_9148, IMG_0297, IMG_9149, IMG_0293, IMG_9153, IMG_9154, IMG_0291, IMG_9155, IMG_0296, IMG_9150, IMG_0295, IMG_9151, IMG_9152); phone GPS, about 10 m lands 10 m from this pin"
+    "Dec 14 2026 review: 01 vs 27 settled: facing the chapel front door (IMG_0014), the deep purple-red maple is on the left, which is the inventory's \"01 Left of Ames Chapel\" (Bloodgood). On Oct 24 it still held dark red-purple leaves with red samaras (IMG_0296).",
+    "Dec 14 2026 review: Cultivar stays B: Bloodgood fits, but other purple Japanese maples look alike. A July check that the leaves hold deep red all summer closes it."
    ],
    "rename_from": "",
    "individuals": 1,
    "memorial": "",
    "source": "Hingham Cemetery Tree Inventory, incomplete working copy Oct/Nov 2025 (B. Nicosia); two source sheets",
-   "lat": 42.2425527,
-   "lon": -70.8873548,
-   "location_status": "suggested",
-   "location_method": "Suggested from official map icon L: Inventory says \"Left of Ames Chapel\"; official map icon L (Japanese maple) sits beside the chapel",
-   "location_accuracy_m": 25,
+   "lat": 42.2424861,
+   "lon": -70.8873097,
+   "location_status": "photo_gps",
+   "location_method": "Placed from the median GPS of 26 Oct 24 2026 photos of the purple-red maple left of the chapel door (IMG_0014, IMG_0296, IMG_9148)",
+   "location_accuracy_m": 10,
    "suggested_icon": "L",
    "suggestion_strength": "strong",
    "tags": [
@@ -172,8 +174,8 @@
    "section_note": "",
    "as_written": "Tamarack, American Larch",
    "notes_as_written": "11 in Section A",
-   "scientific_name": "Larix decidua or Larix laricina (pending cone check)",
-   "common_name": "Larch (tamarack or European larch)",
+   "scientific_name": "Larix decidua",
+   "common_name": "European larch (grove of 11 in Section A)",
    "family": "Pinaceae",
    "origin": "L. laricina native to Massachusetts; L. decidua native to the Alps and central Europe",
    "origin_tag": "Unknown",
@@ -182,11 +184,13 @@
    "story": "These are conifers that break the rules: they drop every needle each fall after turning bright gold. Eleven of them grow in Section A, one of the largest larch groves in a South Shore cemetery.",
    "season": "fall color gold, spring soft new needles",
    "taxon_confidence": "B",
-   "taxon_confidence_reason": "Genus certain; species disputed between the inventory (laricina) and the official map (decidua). European larch is the expected 19th-century planting.",
+   "taxon_confidence_reason": "Inventory says tamarack, but the cone photographed 17 m from this pin (IMG_9283) is a 3 cm rosette with 30+ scales, and the two plaqued trees nearby read \"Larix decidua, European larch\" (IMG_2518, Derby Academy Class 1998). One tamarack in the grove is still possible until each tree is checked.",
    "flags": [
-    "Species unresolved: inventory vs official map",
     "Same taxon as map icon I",
-    "Photo GPS check: the GPS of 46 photos from the Nov 2 2025 walk (IMG_5749, IMG_9283, IMG_9290, IMG_9291, IMG_2525, IMG_2526, IMG_2527, IMG_9368, IMG_9369, IMG_9370, IMG_9371, IMG_9375, IMG_9376, IMG_9377, IMG_9378, IMG_9381, IMG_9382, IMG_9383, IMG_9384, IMG_9385, IMG_9386, IMG_9387, IMG_9388, IMG_9277, IMG_9278, IMG_9279, IMG_9280, IMG_9281, IMG_9282, IMG_2468, IMG_9284, IMG_2469, IMG_9285, IMG_9286, IMG_9287, IMG_2470, IMG_2471, IMG_9288, IMG_9289, IMG_9223, IMG_9270, IMG_9271, IMG_9272, IMG_9273, IMG_9276, IMG_2466); phone GPS, about 10 m lands 30 m from this pin"
+    "Photo GPS check: the GPS of 46 photos from the Nov 2 2025 walk (IMG_5749, IMG_9283, IMG_9290, IMG_9291, IMG_2525, IMG_2526, IMG_2527, IMG_9368, IMG_9369, IMG_9370, IMG_9371, IMG_9375, IMG_9376, IMG_9377, IMG_9378, IMG_9381, IMG_9382, IMG_9383, IMG_9384, IMG_9385, IMG_9386, IMG_9387, IMG_9388, IMG_9277, IMG_9278, IMG_9279, IMG_9280, IMG_9281, IMG_9282, IMG_2468, IMG_9284, IMG_2469, IMG_9285, IMG_9286, IMG_9287, IMG_2470, IMG_2471, IMG_9288, IMG_9289, IMG_9223, IMG_9270, IMG_9271, IMG_9272, IMG_9273, IMG_9276, IMG_2466); phone GPS, about 10 m lands 30 m from this pin",
+    "Dec 14 2026 review: 04 is the grove, not one tree: the inventory reads \"Tamarack, American Larch, 11 in Section A\" on both sheets.",
+    "Dec 14 2026 review: 45 and 49 are members of this grove, not alternatives to it. Their pins sit 15 m and 26 m outside the traced Section A line, and Section A is the nearest section to both; the traced lines are schematic.",
+    "Dec 14 2026 review: Field: count the larches in the grove (expect 11) and pick up a cone under each; any thumbnail-sized cone with 10 to 20 scales is a tamarack."
    ],
    "rename_from": "",
    "individuals": 11,
@@ -206,7 +210,7 @@
     "On official map",
     "Group of 11"
    ],
-   "taxon_key": "Larix (one taxon, species pending)",
+   "taxon_key": "Larix decidua",
    "maintenance": "Oct 24 2026 read: cannot tell; good; fair to good; fair: crown thin and high, long bare trunk; fair: pronounced lean, crown confined to the top third; Plaque has come off its stake and lies on the ground; worth re-setting.; Heavy lichen on the trunks; the big trunk has deep scaly grey plates. Crowns full. The cone count on the pendulous twigs is very high this year.; very heavy cone crop; trunk base sits between a paved path and gravel, watch for compaction; Check crown density next summer; thin crown may be normal fall drop.; Arborist should assess the lean and root plate.",
    "photo_gps": {
     "lat": 42.2421171,
@@ -233,7 +237,9 @@
    "season": "fall color russet red",
    "taxon_confidence": "A",
    "taxon_confidence_reason": "Common, well-marked native species.",
-   "flags": [],
+   "flags": [
+    "Dec 14 2026 review: Red oak vs pin or scarlet oak: IMG_4610 shows large broad blades with sinuses reaching about halfway to the midrib, which is northern red oak. Pin and scarlet oak cut past two-thirds in deep C-shaped sinuses. An acorn cap (shallow saucer = red, deep bowl with concentric rings = scarlet) would make it certain."
+   ],
    "rename_from": "",
    "individuals": 1,
    "memorial": "",
@@ -272,7 +278,8 @@
    "taxon_confidence": "A",
    "taxon_confidence_reason": "Distinctive and easily verified; spelling corrected from 'abides'.",
    "flags": [
-    "Spelling: Picea abides > Picea abies"
+    "Spelling: Picea abides > Picea abies",
+    "Dec 14 2026 review: Section check: both photos (IMG_3103, IMG_9584) agree within 2 m. The spot is 44 m beyond the traced Section A line, with A the nearest section. 05 (red oak, Section A) is 3 m outside the same line, and the 45 and 49 larches are 15 m and 26 m outside it, so the traced A boundary on the Lincoln tomb hill is probably drawn too tight. Keep the photo position; confirm the section on the next walk."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -787,7 +794,8 @@
    "taxon_confidence": "C",
    "taxon_confidence_reason": "Genus only. Only female trees bear fruit.",
    "flags": [
-    "Genus-only row, excluded from the taxa count"
+    "Genus-only row, excluded from the taxa count",
+    "Dec 14 2026 review: IMG_9425: leaves very glossy, dark, narrow, with few spines, and a heavy berry set. American holly (Ilex opaca) leaves are matte, so this is more likely English holly or a hybrid such as Foster or Nellie R. Stevens. Bring a leaf: count the spines and check the gloss."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -952,7 +960,8 @@
    "taxon_confidence_reason": "Identification appeared only on the later list; ponderosa is hardy but rare in the East. Needle count and bark will settle it.",
    "flags": [
     "Treated as genus-only until verified",
-    "May be the official map's Pinus cembra (icon J)"
+    "May be the official map's Pinus cembra (icon J)",
+    "Dec 14 2026 review: IMG_1918: long needles in tufts with small cones, which does not fit ponderosa's big 3 to 6 in cones. Count the needles per bundle: 2 = red or Austrian pine, 3 = ponderosa."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -1176,7 +1185,8 @@
    "taxon_confidence": "B",
    "taxon_confidence_reason": "Species certain; cultivar unknown but noted as different from tree 01.",
    "flags": [
-    "Record summer leaf color and habit to name the cultivar"
+    "Record summer leaf color and habit to name the cultivar",
+    "Dec 14 2026 review: 27 is the maple on the right of the chapel door, by the side steps. Its Oct 24 leaves were green on red stalks (IMG_9236 to 9238); the Nov 2 2025 photos at the same spot show bright scarlet-orange fall color, not Bloodgood purple. Name the cultivar from July leaf color and habit."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -1218,7 +1228,8 @@
    "flags": [
     "Genus-only row, excluded from the taxa count",
     "Probably the official map's icon N",
-    "Photo GPS check: the GPS of 2 photos from the Nov 2 2025 walk (IMG_0028, IMG_4382); phone GPS, about 10 m lands 23 m from this pin"
+    "Photo GPS check: the GPS of 2 photos from the Nov 2 2025 walk (IMG_0028, IMG_4382); phone GPS, about 10 m lands 23 m from this pin",
+    "Dec 14 2026 review: IMG_0028: heart-shaped, finely toothed leaves of modest size. Measure a leaf: under 3 in across = littleleaf linden (Tilia cordata), 4 to 6 in = American basswood (Tilia americana)."
    ],
    "rename_from": "",
    "individuals": 1,
@@ -1745,8 +1756,8 @@
    "location_status": "photo_gps",
    "lat": 42.2423885,
    "lon": -70.8871426,
-   "taxon_confidence": "C",
-   "taxon_confidence_reason": "Read from the Nov 2 2025 photos only; not in the inventory or on the official map. Confirm on the walk, then keep or drop the number.",
+   "taxon_confidence": "B",
+   "taxon_confidence_reason": "Five-needle bundles held in hand (IMG_9220, IMG_9221) and 5 to 6 in slender hanging cones (IMG_2412, IMG_2413). Swiss stone pine cones are 2 to 3 in and egg-shaped; red pine has two needles.",
    "as_written": "",
    "notes_as_written": "",
    "tags": [
@@ -1754,7 +1765,8 @@
     "Needs field check"
    ],
    "flags": [
-    "Proposed new specimen from the Nov 2 2025 photos; not in the inventory. Confirm, name and number it on the walk."
+    "Proposed new specimen from the Nov 2 2025 photos; not in the inventory. Confirm, name and number it on the walk.",
+    "Dec 14 2026 review: Pine species settled: eastern white pine. The \"small egg-shaped cones\" conflict came from IMG_2465 and IMG_2467, a trunk 21 m from this pin with reddish flat-plated bark, which is a two-needle pine (probably one of the knoll pines with 44). Those two photos are unlinked from 40."
    ],
    "source": "Proposed Nov 18 2026 from the Nov 2 2025 photo walk",
    "story": "",
@@ -1943,7 +1955,7 @@
    "section": "",
    "section_note": "placed from the Oct 24 2026 photo GPS",
    "scientific_name": "Larix decidua",
-   "common_name": "European larch (second tree)",
+   "common_name": "European larch (one of the 04 grove)",
    "family": "Pinaceae",
    "origin_tag": "Not specified",
    "growth_type": "",
@@ -1964,8 +1976,8 @@
    ],
    "flags": [
     "Proposed new specimen from the Oct 24 2026 photo walk; not in the inventory. Confirm, name and number it on the walk.",
-    "Alternatives named by the readers: 04",
-    "Photo GPS check: the GPS of 50 photos from the Nov 2 2025 walk (IMG_9365, IMG_9366, IMG_9367, IMG_9372, IMG_9373, IMG_9374, IMG_9379, IMG_9380, IMG_2508, IMG_2509, IMG_9340, IMG_9341, IMG_2510, IMG_2511, IMG_2512, IMG_2513, IMG_9342, IMG_2514, IMG_9343, IMG_9344, IMG_9345, IMG_9346, IMG_9347, IMG_9348, IMG_9349, IMG_9350, IMG_9351, IMG_2515, IMG_9352, IMG_2516, IMG_9353, IMG_9354, IMG_9355, IMG_9356, IMG_9357, IMG_9359, IMG_9360, IMG_9361, IMG_2517, IMG_2518, IMG_9358, IMG_2519, IMG_2520, IMG_2521, IMG_2522, IMG_2523, IMG_2524, IMG_9362, IMG_9363, IMG_9364); phone GPS, about 10 m lands 8 m from this pin"
+    "Photo GPS check: the GPS of 50 photos from the Nov 2 2025 walk (IMG_9365, IMG_9366, IMG_9367, IMG_9372, IMG_9373, IMG_9374, IMG_9379, IMG_9380, IMG_2508, IMG_2509, IMG_9340, IMG_9341, IMG_2510, IMG_2511, IMG_2512, IMG_2513, IMG_9342, IMG_2514, IMG_9343, IMG_9344, IMG_9345, IMG_9346, IMG_9347, IMG_9348, IMG_9349, IMG_9350, IMG_9351, IMG_2515, IMG_9352, IMG_2516, IMG_9353, IMG_9354, IMG_9355, IMG_9356, IMG_9357, IMG_9359, IMG_9360, IMG_9361, IMG_2517, IMG_2518, IMG_9358, IMG_2519, IMG_2520, IMG_2521, IMG_2522, IMG_2523, IMG_2524, IMG_9362, IMG_9363, IMG_9364); phone GPS, about 10 m lands 8 m from this pin",
+    "Dec 14 2026 review: Member of the 04 larch grove (\"11 in Section A\"); keep its own number only if the board wants plaqued trees numbered individually."
    ],
    "source": "Proposed Nov 18 2026 from the Oct 24 2026 photo walk",
    "story": "",
@@ -2129,7 +2141,7 @@
    "section": "",
    "section_note": "placed from the Oct 24 2026 photo GPS",
    "scientific_name": "Larix decidua",
-   "common_name": "European larch (second tree)",
+   "common_name": "European larch (one of the 04 grove)",
    "family": "Pinaceae",
    "origin_tag": "Not specified",
    "growth_type": "",
@@ -2150,8 +2162,8 @@
    ],
    "flags": [
     "Proposed new specimen from the Oct 24 2026 photo walk; not in the inventory. Confirm, name and number it on the walk.",
-    "Alternatives named by the readers: 04; new-U046-larch-1998",
-    "Photo GPS check: the GPS of 11 photos from the Nov 2 2025 walk (IMG_9389, IMG_9390, IMG_9391, IMG_9392, IMG_9393, IMG_9394, IMG_9395, IMG_9396, IMG_9397, IMG_9398, IMG_9399); phone GPS, about 10 m lands 0 m from this pin"
+    "Photo GPS check: the GPS of 11 photos from the Nov 2 2025 walk (IMG_9389, IMG_9390, IMG_9391, IMG_9392, IMG_9393, IMG_9394, IMG_9395, IMG_9396, IMG_9397, IMG_9398, IMG_9399); phone GPS, about 10 m lands 0 m from this pin",
+    "Dec 14 2026 review: Member of the 04 larch grove (\"11 in Section A\"); keep its own number only if the board wants plaqued trees numbered individually."
    ],
    "source": "Proposed Nov 18 2026 from the Oct 24 2026 photo walk",
    "story": "",
